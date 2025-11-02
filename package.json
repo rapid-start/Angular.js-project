@@ -1,0 +1,35 @@
+{
+  "name": "angular.js-project",
+  "version": "0.1.0",
+  "description": "Angular.js原型项目",
+  "scripts": {
+    "start": "npm install && npm run dev",
+    "dev": "grunt",
+    "build": "oipage-cli disk --delete build && grunt prod"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rapid-start/Angular.js-project.git"
+  },
+  "keywords": [
+    "grunt",
+    "angularjs"
+  ],
+  "author": "zxl20070701",
+  "bugs": {
+    "url": "https://github.com/rapid-start/Angular.js-project/issues"
+  },
+  "homepage": "https://github.com/rapid-start/Angular.js-project#readme",
+  "devDependencies": {
+    "autoprefixer": "^7.2.5",
+    "grunt": "^1.0.4",
+    "grunt-contrib-concat": "^1.0.1",
+    "grunt-contrib-connect": "^2.1.0",
+    "grunt-contrib-csslint": "^2.0.0",
+    "grunt-contrib-cssmin": "^2.2.1",
+    "grunt-contrib-jshint": "^1.1.0",
+    "grunt-contrib-uglify": "^3.3.0",
+    "grunt-postcss": "^0.9.0",
+    "oipage": "^1.4.1"
+  }
+}
